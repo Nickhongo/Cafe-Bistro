@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bistro Delight - Fine Dining & Cafe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">🍽️ Bistro Delight</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#menu"><span class="icon">📋</span>Menu</a></li>
+                <li><a href="#about"><span class="icon">👨‍🍳</span>About</a></li>
+                <li><a href="#gallery"><span class="icon">📸</span>Gallery</a></li>
+                <li><a href="#contact"><span class="icon">📞</span>Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <a href="#reservation" class="cta-button">Reserve Table</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Exceptional Dining Experience</h1>
+            <p>Where culinary artistry meets warm hospitality. Discover flavors that tell a story in every bite.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">View Menu</a>
+                <a href="#reservation" class="btn-secondary">Book Table</a>
+            </div>
+        </div>
+        <div class="hero-video">
+            <div class="video-placeholder">
+                <span class="play-icon">▶</span>
+                <p>Watch Our Story</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>Expert Chefs</h3>
+                    <p>Award-winning culinary team with 20+ years of experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Locally sourced, organic ingredients delivered daily</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍷</div>
+                    <h3>Fine Dining</h3>
+                    <p>Elegant atmosphere perfect for special occasions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Artisan Coffee</h3>
+                    <p>Specialty coffee blends roasted in-house daily</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Preview Section -->
+    <section id="menu" class="menu-preview">
+        <div class="container">
+            <h2 class="section-title">Our Signature Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="appetizers">Appetizers</button>
+                <button class="tab-btn" data-tab="mains">Main Courses</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+                <button class="tab-btn" data-tab="drinks">Beverages</button>
+            </div>
+            
+            <div class="tab-content active" id="appetizers">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1541014741259-de529411b96a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Truffle Arancini</h4>
+                            <p>Crispy risotto balls with black truffle and parmesan</p>
+                            <span class="price">$18</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url(https://media.istockphoto.com/id/1457092074/photo/baked-salmon-fillet-with-vegetables.webp?a=1&b=1&s=612x612&w=0&k=20&c=P3fLPQUHCqQBNoTbNUZn0qQ3ubHqCcD1GrGRyQ7GahY=);"></div>
+                        <div class="menu-info">
+                            <h4>Seared Scallops</h4>
+                            <p>Pan-seared scallops with cauliflower purée and pancetta</p>
+                            <span class="price">$24</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url(https://media.istockphoto.com/id/2169975933/photo/salmon-piccata-with-lemon-caper-sauce-in-a-pan.webp?a=1&b=1&s=612x612&w=0&k=20&c=k2RbVHVOHMnmEb-5qdSBfLBeh94gnMAP8dEDV8ELeh4=);"></div>
+                        <div class="menu-info">
+                            <h4>Burrata Caprese</h4>
+                            <p>Fresh burrata with heirloom tomatoes and basil oil</p>
+                            <span class="price">$16</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="mains">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Wagyu Beef Tenderloin</h4>
+                            <p>Premium wagyu with roasted vegetables and red wine jus</p>
+                            <span class="price">$65</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url(https://plus.unsplash.com/premium_photo-1692309186544-676236cdab1b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFBhbiUyMFNlYXJlZCUyMFNhbG1vbnxlbnwwfHwwfHx8MA%3D%3D);"></div>
+                        <div class="menu-info">
+                            <h4>Pan-Seared Salmon</h4>
+                            <p>Atlantic salmon with quinoa pilaf and lemon butter</p>
+                            <span class="price">$32</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1551782450-17144efb9c50?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Lobster Risotto</h4>
+                            <p>Creamy arborio rice with fresh lobster and saffron</p>
+                            <span class="price">$48</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="desserts">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Chocolate Soufflé</h4>
+                            <p>Warm chocolate soufflé with vanilla bean ice cream</p>
+                            <span class="price">$14</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Crème Brûlée</h4>
+                            <p>Classic vanilla custard with caramelized sugar crust</p>
+                            <span class="price">$12</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Tiramisu</h4>
+                            <p>Traditional Italian dessert with espresso and mascarpone</p>
+                            <span class="price">$13</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="drinks">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Signature Cocktails</h4>
+                            <p>Craft cocktails made with premium spirits and fresh ingredients</p>
+                            <span class="price">$15-18</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="menu-info">
+                            <h4>Artisan Coffee</h4>
+                            <p>Single-origin beans roasted daily, expertly brewed</p>
+                            <span class="price">$4-8</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image" style="background-image: url(https://media.istockphoto.com/id/544666490/photo/wine-tasting.webp?a=1&b=1&s=612x612&w=0&k=20&c=aNrrZ_F7VQAOKH-HrM_IojMRxRjz2Nw6XR0IEzD7Pxg=);"></div>
+                        <div class="menu-info">
+                            <h4>Wine Selection</h4>
+                            <p>Curated wines from renowned vineyards worldwide</p>
+                            <span class="price">$12-25</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Culinary Journey</h2>
+                    <p>Founded in 2015, Bistro Delight has been a cornerstone of fine dining in the heart of the city. Our passion for exceptional cuisine and warm hospitality creates unforgettable dining experiences.</p>
+                    <p>Chef Maria Rodriguez, our head chef with over 20 years of experience, leads our culinary team in creating innovative dishes that blend traditional techniques with modern flavors.</p>
+                    <div class="chef-signature">
+                        <img src="https://plus.unsplash.com/premium_photo-1661778091956-15dbe6e47442?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2hlZnxlbnwwfHwwfHx8MA%3D%3D" alt="Chef Signature" class="signature-img">
+                        <div>
+                            <p><strong>Chef Maria Rodriguez</strong></p>
+                            <p>Head Chef & Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1551782450-17144efb9c50?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                <div class="gallery-item" style="background-image: url(https://plus.unsplash.com/premium_photo-1687697861242-03e99059e833?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2hlZnxlbnwwfHwwfHx8MA%3D%3D);"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Absolutely incredible experience! The truffle risotto was divine and the service was impeccable. Will definitely be back!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGh1bWFuc3xlbnwwfHwwfHx8MA%3D%3D" alt="Sarah J.">
+                        <div>
+                            <h5>Sarah Johnson</h5>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Perfect for our anniversary dinner. The atmosphere is romantic and the chef's tasting menu exceeded all expectations!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael R.">
+                        <div>
+                            <h5>Simon Nyagah</h5>
+                            <span>Regular Guest</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The coffee here is exceptional! As a coffee enthusiast, I'm impressed by their attention to detail and brewing technique."</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGh1bWFuc3xlbnwwfHwwfHx8MA%3D%3D" alt="Emma L.">
+                        <div>
+                            <h5>Liu Kang</h5>
+                            <span>Coffee Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="contact" class="reservation">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="reservation-content">
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select Guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="7">7+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="occasion">Special Occasion</label>
+                                <select id="occasion" name="occasion">
+                                    <option value="">None</option>
+                                    <option value="birthday">Birthday</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="business">Business Dinner</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="requests">Special Requests</label>
+                            <textarea id="requests" name="requests" rows="3" placeholder="Dietary restrictions, seating preferences, etc."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Reserve Table</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Visit Us</h3>
+                    <div class="contact-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <strong>Address:</strong><br>
+                            123 Culinary Street<br>
+                            Downtown District, NY 10001
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📞</span>
+                        <div>
+                            <strong>Phone:</strong><br>
+                            (555) 123-DINE
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">📧</span>
+                        <div>
+                            <strong>Email:</strong><br>
+                            reservations@bistrodelight.com
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">⏰</span>
+                        <div>
+                            <strong>Hours:</strong><br>
+                            Mon-Thu: 5:00 PM - 10:00 PM<br>
+                            Fri-Sat: 5:00 PM - 11:00 PM<br>
+                            Sun: 5:00 PM - 9:00 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Bistro Delight. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">📘 Facebook</a>
+                <a href="#">📷 Instagram</a>
+                <a href="#">🐦 Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
